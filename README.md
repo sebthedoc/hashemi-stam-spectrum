@@ -21,12 +21,17 @@ Consequently, Corollaries 4.4, 4.5, and 4.8 of arXiv:2604.11922v2 hold unconditi
 
 - PROOF.md: full self-contained proof (scale invariance, differential operator form, Hermite generating function action, implicit differentiation with Lagrange interpolation, and Gauss-Hermite quadrature orthonormality).
 - GATE.md: independent line-by-line audit against arXiv:2604.11922v2 and summary of independent exact-rational and 130-digit mpmath checks (verdict: PASS).
+- verify_spectrum.py: standalone exact-rational and 100-digit mpmath verification script testing n = 2..7 directly against Hashemi equations (4) and (15).
 - CITATION.cff: citation metadata.
 - .zenodo.json: Zenodo archive metadata.
 - LICENSE: Apache License, Version 2.0.
 - SHA256SUMS.txt: SHA-256 checksums for repository files.
 
 ## Verification
+
+Run the standalone verifier (requires mpmath):
+
+    python3 verify_spectrum.py
 
 Verify file integrity:
 

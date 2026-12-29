@@ -1,7 +1,6 @@
 # Proof of Conjecture 4.1 and Remark 4.2 in Hashemi (arXiv:2604.11922v2)
 
 Date: 29 December 2026
-Target: `hashemi-finite-free-stam-spectrum` from `swarm6/scout-helium/TARGETS14.md`
 Source paper: Baran Hashemi, "Spectral Structure in Finite Free Information Inequalities and p-Stam Phase Transitions", arXiv:2604.11922v2 (submitted 13 April 2026, updated 15 May 2026), category `math.PR`.
 
 ## Verdict
@@ -126,7 +125,7 @@ so e_0 = (1/sqrt(n)) 1 and W = 1^perp = Span{e_1, ..., e_{n-1}}. Since E_n is di
 
 ## Additional Consistency Checks and Consequences
 
-1. Exact verification in Python: A script (`$RCT_SWARM_TMP/hashemi-stam/verify.py`) verified both the exact rational polynomial identities (f \boxplus_n He_n = exp(-D^2 / 2) f and Hermite scaling) for n = 2..10 using `fractions.Fraction`, and the matrix identities for n = 2..10 in 120-digit `mpmath` arithmetic (constructing E_n directly from implicit differentiation). Across all n = 2..10:
+1. Exact verification in Python: The standalone script `verify_spectrum.py` verifies both the exact rational polynomial identities (f \boxplus_n He_n = exp(-D^2 / 2) f and Hermite scaling) for n = 2..7 using `fractions.Fraction`, and the matrix identities for n = 2..7 directly from Hashemi's equations (4) and (15) in 100-digit `mpmath` arithmetic (with variance-1 normalized roots `h^{(n)}`). Across all n = 2..7:
    - max|Q^T Q - I| <= 7.3e-120
    - max|E_n - E_n^T| <= 5.3e-120
    - max|Q^T E_n Q - diag(2^{-k/2})| <= 8.8e-120
