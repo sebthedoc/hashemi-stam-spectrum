@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Proof of Conjecture 4.1 and Remark 4.2 in Hashemi (arXiv:2604.11922v2)"
+message: "If you use this proof, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Sonntag
+    given-names: Sebastian
+    email: sebastian.sonntag@tuni.fi
+    affiliation: Tampere University
+version: "v1.0.0"
+date-released: "2026-12-29"
+license: Apache-2.0
+keywords:
+  - finite free probability
+  - Hermite polynomials
+  - Gauss-Hermite quadrature
+  - Stam inequality
+  - spectral decomposition
+references:
+  - type: article
+    title: "Spectral Structure in Finite Free Information Inequalities and p-Stam Phase Transitions"
+    authors:
+      - family-names: Hashemi
+        given-names: Baran
+    identifiers:
+      - type: other
+        value: "arXiv:2604.11922v2"
