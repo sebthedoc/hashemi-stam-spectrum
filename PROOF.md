@@ -13,7 +13,7 @@ The related p-Stam validity conjecture for p in (1, 2) (Conjecture 5.2 and the s
 
 ## Status Check (through 29 December 2026)
 
-Web searches for `2604.11922`, `p-Stam`, `finite free`, `Geometric spectrum`, and `E_n` across arXiv, GitHub, Zenodo, and Palomar Registry returned only `arXiv:2604.11922v2` (updated 15 May 2026), with no published proof, counterexample, or follow-up resolving Conjecture 4.1.
+Web searches for `2604.11922`, `p-Stam`, `finite free`, `Geometric spectrum`, and `E_n` across arXiv, GitHub, Zenodo, and Palomar Registry returned only `arXiv:2604.11922v2` (updated 15 May 2026), and no follow-up. That search missed arXiv:2609.10367v1 (9 September 2026), whose Theorem A.1 had already proved the conjecture.
 
 ## Verbatim Statement and Definitions
 
@@ -143,4 +143,4 @@ so e_0 = (1/sqrt(n)) 1 and W = 1^perp = Span{e_1, ..., e_{n-1}}. Since E_n is di
 
 - Conjecture 5.2 (p-Stam inequality for p in (1, 2] and n >= 3) and the corresponding subcritical side of Conjecture 5.1.
 - Conjecture 6.2 (strictness of p-Stam for p in (1, 2)).
-- Formalization of the proof above in Lean 4 (all ingredients are standard: polynomial derivatives, generating function of Hermite polynomials, Lagrange interpolation, and Gauss-Hermite quadrature).
+- A Lean 4 formalisation has since been added to this repository.

@@ -1,9 +1,9 @@
 {
-  "title": "Proof of Conjecture 4.1 and Remark 4.2 in Hashemi (arXiv:2604.11922v2)",
+  "title": "A formalisation and second proof of Conjecture 4.1 and Remark 4.2 in Hashemi (arXiv:2604.11922v2), answered earlier by others",
   "upload_type": "software",
-  "version": "v1.0.0",
-  "publication_date": "2026-12-29",
-  "description": "Answered earlier by others: B. Hashemi and Hyun, \"When Finite Free Curves Split\", arXiv:2609.10367v1 (9 September 2026), Theorem A.1, prove the conjecture and the remark on paper, in a more general form (unequal Hermite scales). Our result (29 December 2026) came later; the Lean file here is a formalisation of this known result. It is not counted as solved here. An elementary, exact proof of Conjecture 4.1 (geometric spectrum of E_n) and Remark 4.2 (symmetry of E_n) from Baran Hashemi, \"Spectral Structure in Finite Free Information Inequalities and p-Stam Phase Transitions\" (arXiv:2604.11922v2), including a mathematical report, an independent audit, and a standalone exact-rational and high-precision mpmath verification script.",
+  "version": "v1.1.0",
+  "publication_date": "2026-12-30",
+  "description": "Answered earlier by others: B. Hashemi and Hyun, \"When Finite Free Curves Split\", arXiv:2609.10367v1 (9 September 2026), Theorem A.1, prove the conjecture and the remark on paper, in a more general form (unequal Hermite scales). Our result (29 December 2026) came later; the Lean file here is a formalisation of this known result. It is not counted as solved here. An elementary, exact proof of Conjecture 4.1 (geometric spectrum of E_n) and Remark 4.2 (symmetry of E_n) from Baran Hashemi, \"Spectral Structure in Finite Free Information Inequalities and p-Stam Phase Transitions\" (arXiv:2604.11922v2), including a mathematical report, an independent audit, and a standalone exact-rational and high-precision mpmath verification script. A Lean 4 with Mathlib formalisation is included.",
   "creators": [
     {
       "name": "Sonntag, Sebastian",
@@ -17,12 +17,18 @@
     "Hermite polynomials",
     "Gauss-Hermite quadrature",
     "Stam inequality",
-    "spectral decomposition"
+    "spectral decomposition",
+    "Lean 4"
   ],
   "related_identifiers": [
     {
       "identifier": "arXiv:2604.11922v2",
       "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.10367",
+      "relation": "references",
       "scheme": "arxiv"
     }
   ]

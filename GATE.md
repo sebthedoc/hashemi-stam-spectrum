@@ -13,7 +13,7 @@ Conjecture 4.1 and Remark 4.2 of `arXiv:2604.11922v2` are fully proved for all i
 
 ## 1. Prior-Work and Source Verification
 
-1. Web searches through 29 December 2026 for `2604.11922`, `Spectral Structure in Finite Free Information Inequalities`, `Geometric spectrum of E_n`, and `finite free p-Stam` returned only `arXiv:2604.11922v2` (15 May 2026). No published proof, follow-up, or counterexample was found.
+1. Web searches through 29 December 2026 for `2604.11922`, `Spectral Structure in Finite Free Information Inequalities`, `Geometric spectrum of E_n`, and `finite free p-Stam` returned only `arXiv:2604.11922v2` (15 May 2026). That search missed arXiv:2609.10367v1 (9 September 2026), whose Theorem A.1 had already proved the conjecture.
 2. Downloaded and extracted `arXiv:2604.11922v2` PDF into temporary storage (deleted after audit). Confirmed that the Hermite/Gauss-Hermite proof does not appear anywhere in `arXiv:2604.11922v2`; Section 4.1 and Appendix A.1 contain only numerical evidence for n in {10, 20, ..., 90}.
 3. Checked verbatim statements against `arXiv:2604.11922v2`:
    - Equation (4) (Section 1.1, p. 2): finite free additive convolution coefficient formula matches verbatim.
