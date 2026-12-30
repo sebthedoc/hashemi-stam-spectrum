@@ -15,10 +15,21 @@ Then:
 3. E_n is symmetric positive definite with the exact spectral decomposition stated in PROOF.md.
 4. On W = 1^perp, both the eigenvalues and the singular values of E_n|_W are {2^{-k/2} : k = 1, ..., n-1}, independent of n.
 
-Consequently, Corollaries 4.4, 4.5, and 4.8 of arXiv:2604.11922v2 hold unconditionally for all n >= 2.
+Consequently, Corollaries 4.4, 4.5, and 4.8 of arXiv:2604.11922v2 hold unconditionally for all n >= 2 (paper argument; see Lean 4 status below).
+
+## Lean 4 Formalisation
+
+Conjecture 4.1 and Remark 4.2 (symmetry of E_n) of arXiv:2604.11922v2 are formally proved in Lean 4 / Mathlib v4.36.0 for every n >= 2, with the convolution defined by the coefficient formula (4) and E_n by equation (15); the proof uses only the axioms propext, Classical.choice and Quot.sound.
+
+- File: `Hashemi.lean` (headline theorem `Hashemi.hashemi_conj41_rem42`; sha256 `92adefefb1bb1ca2d2bce80b1a3a03ec7212800273163755b12fcf45374225eb`).
+- Statement mapping and scope: `STATEMENT.md`.
+- Not formalised in Lean: definition (3) and its equivalence with (4), nonnegativity of the entries of E_n, the trace limit sqrt(2) + 1 after Remark 4.2, Remarks 4.3, 4.6, 4.9, equation (16), Corollaries 4.4, 4.5, and 4.8 (these rest on the paper argument), and anything in Sections 5 and 6.
+- Independent gate verdict: PASS with repairs to `STATEMENT.md` wording only (30 December 2026); `Hashemi.lean` accepted unchanged. No person has checked anything.
 
 ## Contents
 
+- Hashemi.lean: Lean 4 / Mathlib v4.36.0 formalisation of Conjecture 4.1 and Remark 4.2 (`Hashemi.hashemi_conj41_rem42`).
+- STATEMENT.md: verbatim Lean definitions, headline theorem, mapping to the paper, and what is not formalised.
 - PROOF.md: full self-contained proof (scale invariance, differential operator form, Hermite generating function action, implicit differentiation with Lagrange interpolation, and Gauss-Hermite quadrature orthonormality).
 - GATE.md: independent line-by-line audit against arXiv:2604.11922v2 and summary of independent exact-rational and 130-digit mpmath checks (verdict: PASS).
 - verify_spectrum.py: standalone exact-rational and 100-digit mpmath verification script testing n = 2..7 directly against Hashemi equations (4) and (15).
